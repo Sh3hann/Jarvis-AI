@@ -34,7 +34,7 @@
 ## Table of Contents
 
 - [What is Jarvis AI?](#what-is-jarvis-ai)
-- [Dynamic Island Desktop Experience](#dynamic-island-desktop-experience)
+- [Desktop HUD & Dynamic Island Experience](#desktop-hud--dynamic-island-experience)
 - [System Architecture](#system-architecture)
 - [Core Capabilities](#core-capabilities)
   - [Real-Time Voice & Speech Engine](#real-time-voice--speech-engine)
@@ -65,23 +65,23 @@ Most AI tools are confined to browser tabs or stateless chat boxes. **Jarvis AI*
 
 ---
 
-## Dynamic Island Desktop Experience
+## Desktop HUD & Dynamic Island Experience
 
-JARVIS includes an OLED floating desktop pill interface engineered with true black (`#000000`), frosted borders, and micro-animations:
+JARVIS combines a native **Neural Orb desktop HUD** (with live controls, mission transcript, and local audit status) with an OLED **Dynamic Island** floating top pill:
 
 <div align="center">
 
-### 1. Compact Floating Pill
-<img src="docs/images/jarvis-island-compact-desktop.jpg" alt="JARVIS Dynamic Island Compact Pill" width="900" />
+### 1. Neural Orb HUD, Controls & Live Telemetry
+<img src="docs/images/jarvis-neural-orb-hud.png" alt="JARVIS AI Neural Orb HUD and Dynamic Island" width="900" />
 
-*Always-on-top floating pill integrated at the top of your desktop.*
+*Full desktop interface featuring the Neural Orb visualization, quick controls drawer, live mission transcript, and floating Dynamic Island pill.*
 
 <br />
 
-### 2. Expanded Telemetry & Weather Card
-<img src="docs/images/jarvis-island-expanded-card.jpg" alt="JARVIS Dynamic Island Expanded Card" width="700" />
+### 2. Minimalist JARVIS Core & Command Interface
+<img src="docs/images/jarvis-logo-hud.png" alt="JARVIS AI Core Logo Interface" width="900" />
 
-*Expanded card displaying live weather, telemetry, and quick controls.*
+*Clean core interface with live microphone status, sleep/interrupt controls, and direct natural-language command bar.*
 
 </div>
 
